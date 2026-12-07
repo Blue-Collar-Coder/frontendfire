@@ -1,0 +1,54 @@
+number: 172
+type: news
+title: "Is Claude Sabotaging Our Work?"
+date: 2026-12-07
+teaser: >
+  Anthropic’s raising eyebrows over Claude’s sabotage accusations and its retreat from open source, independent browser Ladybird reaches alpha, and JetBrains offers voluntary exits. The software world’s shifting fast.
+description: >
+  The title’s a bit overdramatic, but Anthropic’s been accused of Claude sabotaging certain types of work like AI research, model training, and a myriad of other grievances users have come up with. Although it disputes the claims, Anthropic’s terms of service explicitly prohibit building competing products or services and as it continues to stretch the limits of what Claude can do (code, design, writing, etc.), so who’s to say when it may deem companies building those sorts of products “competition” and arbitrarily limit or cut off access?
+
+
+  In an unrelated post, Anthropic’s founder is back with his latest blog post about how he’s approaching AI development and one item of note was how Anthropic’s trying to build everything it needs software-wise internally to limit the potential for hacking from compromised open source software. Perhaps this makes sense for a company this big and influential, but software’s been built on open source for decades, and deciding to build (and maintain) everything in house, forevermore, seems like a mountain of tech debt and time spent not building your core product, to us.
+
+
+  The independent, open-source, built from scratch browser we first talked about 2+ years ago on the podcast Ladybird, has reached alpha stage. It has its own unique rendering and JavaScript engines, and the non-profit group building it invites users to test it out and help them harden it for general release.
+
+
+  Finally, in Lightning News this week, IDE maker JetBrains is the latest to announce a voluntary departure program to employees. We don’t know the specifics of JetBrains’ financials, but it’s no great shock that it’s struggling as developers increasingly turn away from its coding products towards either AI-enhanced IDEs or even no IDEs at all with the likes of Claude and ChatGPT Desktops.
+duration: "53:58"
+chapters:
+  - title: Is Claude sabotaging your work?
+    start: "01:16"
+  - title: Do we even need to share software anymore?
+    start: "10:32"
+  - title: Ladybird browser reaches alpha
+    start: "23:50"
+  - title: JetBrains’ “Voluntary Departure and Support Programme”
+    start: "32:31"
+  - title: What’s making us happy
+    start: "44:46"
+hosts:
+  - paige
+  - jack
+  - tj
+links:
+  - text: Is Claude sabotaging your work?
+    url: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+  - text: Do we even need to share software anymore?
+    url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+  - text: Ladybird browser reaches alpha
+    url: https://ladybird.org/
+  - text: JetBrains’ “Voluntary Departure and Support Programme”
+    url: https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/
+  - text: Wreath door hanger
+    url: https://www.amazon.com/Sattiyrch-0-039-Inch-Ultra-Slim-Supports-Drilling/dp/B07H4HHNQK/ref=sr_1_7
+  - text: Dungeon Crawler Carl
+    url: https://mattdinniman.com/books/dungeon-crawler-carl/
+  - text: VS Code native tabs
+    url: https://lucasprag.com/posts/underrated-vscode-feature-native-tabs/
+  - text: Defending Jacob
+    url: https://www.goodreads.com/book/show/11367726-defending-jacob
+audio: https://www.buzzsprout.com/2226499/episodes/20233412-172-is-claude-sabotaging-our-work.mp3
+spotify: https://open.spotify.com/episode/5VLI9NIp0D9Z2HCzdtpcNJ
+apple: https://podcasts.apple.com/us/podcast/172-is-claude-sabotaging-our-work/id1700169000?i=1000806157620
+youtube: https://youtu.be/7AtduMe4hMM?si=14QUwQ02gig7PTFl
