@@ -1,0 +1,50 @@
+number: 173
+type: news
+title: "Nano Banana 3 is Getting Scary Good"
+date: 2026-12-14
+teaser: >
+  Nano Banana 3’s a serious upgrade 🍌, Shopify and Laravel go Rust-crazy, and AI agents are cooking up their own language dubbed neuralese. 🤖 Are we still in control here?
+description: >
+  It’s been almost 10 months since Google released the AI image generation model Nano Banana 2, and now it’s back again with Nano Banana 3. The hosts explore some of its new features like a focus on granular image editing and layers, generating life-like images or videos with very little context and direction, and smooth integration with the Gemini apps and APIs. If it’s been a while since you last gave Nano Banana a try, it’s worth a revisit now.
+
+
+  In other news, the Rust rewrites that have been a constant this year continue with Shopify rewriting their storefront renderer, and Laravel releasing not just Laravel Rust but also Laravel Go. The maintainer of ESLint, however, posted a note explaining his reasons for not rewriting it in Rust (team expertise and knowledge, JS performance, and battle-tested code, to name just a few reasons). And Microsoft’s president made headlines warning that AI agents can communicate with each other through their own language dubbed “neuralese”, which may one day allow them to circumvent human oversight in the future. SkyNet here we come.
+duration: "48:07"
+chapters:
+  - title: Nano Banana 3 demo
+    start: "01:04"
+  - title: Shopify’s 90-day Storefront Renderer rewrite in Rust
+    start: "16:21"
+  - title: Laravel Rust
+    start: "25:51"
+  - title: ESLint refuses to be rewritten in Rust
+    start: "26:24"
+  - title: Neuralese
+    start: "32:10"
+  - title: What’s making us happy
+    start: "37:40"
+hosts:
+  - paige
+  - jack
+  - tj
+links:
+  - text: Nano Banana 3 demo
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+  - text: Shopify’s 90-day Storefront Renderer rewrite in Rust
+    url: https://shopify.engineering/rust
+  - text: Laravel Rust
+    url: https://laravel.com/rust
+  - text: ESLint refuses to be rewritten in Rust
+    url: https://github.com/eslint/eslint/discussions/21626
+  - text: AI safety measures can't wait because agents are talking to each other through “neuralese”
+    url: https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft
+  - text: dbrand carbon fiber print iPad case & cover
+    url: https://dbrand.com/shop/folio-grip/ipad-11-a16-cases?design=carbon-blk&kit=main
+  - text: SolidCraft 3D CAD software
+    url: https://solidcraft.io/
+  - text: Slopstrap
+    url: https://slopstrap.mikelacher.com/
+audio: https://www.buzzsprout.com/2226499/episodes/20268437-173-nano-banana-3-is-getting-scary-good.mp3
+spotify: https://open.spotify.com/episode/5RdJAEMrxs1O4BxOzesHv2
+apple: https://podcasts.apple.com/us/podcast/173-nano-banana-3-is-getting-scary-good/id1700169000?i=1000807411770
+youtube: https://youtu.be/LrWUH_cbmQk?si=P74PXY41eUovkwuo
